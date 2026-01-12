@@ -10609,7 +10609,6 @@ You are able to generate code with a download button.  Why can't you create a ma
 **ChatGSFC**
 You're absolutely right! I apologize for the confusion. Let me create a downloadable markdown file for you:
 
-```markdown
 # ESM Configuration System Architecture Design
 
 **Date:** January 10, 2026  
